@@ -1,0 +1,121 @@
+using this API:https://dummyjson.com/docs/products
+
+FRONT END
+
+- User stories: 
+    - As a user, I want to view a list of products so that I can browse available items.
+
+    - As a user, I want to sort and filter products by price and category so that I can find items that meet my preferences.
+
+    - As a user, I want a minimalist and user-friendly interface so that I can easily navigate the application.
+
+    - As a user, I want a minimalist design so that I can focus on the products without distractions.
+
+    - As a user, I want to be able to have a quick view of products so that I can easily browse through them.
+
+    - As a user, I want to be able to favorite products outside of a detailed view so it can make browsing easier.
+
+    - As a user, I want to view detailed information about a specific product so that I can make informed purchasing decisions.
+
+    - As a user, I want to add products to my shopping cart so that I can purchase them later.
+
+    - As a user, I want to view the contents of my shopping cart so that I can see what items I have selected.
+
+    - As a user, I want to remove items from my shopping cart so that I can manage my selections.
+
+    - As a user, I want to see the total price of items in my shopping cart so that I know how much I will be spending.
+
+    lands on home page and see a lot of products relevant to previous orders, searches, or cart adds
+Search for specific items
+view list of product search results
+  - The picture
+  - Rating
+  - Pricing
+  - How many orders
+  - button to add to cart
+
+click into product, takes the user to the product detail page
+  - Read product reviews
+  - related products
+  - button to add to cart
+  - product specification
+
+View cart
+  - Display all products added
+  - being able to remove products from cart
+
+Check out
+
+------------------------
+Navbar component that shows the logo and the routes to the pages of the website
+-------------------------
+
+Pages
+
+- Register/Login page
+    -Functionality: 
+        - account management
+        - user authentication (can be simulated)
+        - form 
+
+- Home page 
+    - Functionality:
+        - need to get product data (make an API call)
+        - product list (pass in as a prop)
+            - map through products and display them: need individual product data.
+            - add to cart button: need ID (passed as prop). 
+        
+- Search products Results page
+    - Functionality:
+        - API call
+        - filtering/sorting options
+        - product list (pass in as a prop)
+            - map through products and display them: need individual product data.
+            - add to cart button: need ID (passed as prop).
+        - search bar to search for specific products. Maybe add to navbar
+    
+- Product detail page (either needs a product ID or product object)
+    - Functionality:
+        - API call (get product by ID)
+        - display detailed product information
+            -  add to cart button: need ID (passed as prop).
+        - Review list (review info)
+            - leave review form (can be simulated)
+            - review cards (review info)
+
+- Shopping cart page
+    - Functionality:
+        - display products in cart (cart data)
+            - map through products and display them: need individual product data.
+            - list of items in card as cards
+            - remove from cart button: need ID (passed as prop).
+            - quantity selector
+        - total price calculation
+        - proceed to checkout button
+    
+- Checkout page
+    - Functionality:
+        - display order summary (cart data)
+        - show delivery info
+        - payment info form (can be simulated)
+        - place order button
+        - order confirmation message (can be simulated)
+        - order number with total price
+        - delivery estimate
+
+- Favorites page
+    - Functionality:
+        - heart button to add/remove from favorites
+        - add to cart button on each favorite item
+        - display list of favorite products
+            - map through products and display them: need individual product data.
+            - add to cart button: need ID (passed as prop).
+        - display products in cart (cart data)
+            - map through products and display them: need individual product data.
+            - list of items in card as cards
+            - remove from cart button: need ID (passed as prop).
+            - quantity selector
+        - total price calculation
+        - proceed to checkout button
+        
+    

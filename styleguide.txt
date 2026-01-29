@@ -1,0 +1,12 @@
+use this pallete for styling:
+--tea-green: #ccd5aeff;
+--beige: #e9edc9ff;
+--cornsilk: #fefae0ff;
+--papaya-whip: #faedcdff;
+--light-bronze: #d4a373ff;
+
+This is na modern ecommerce site. It should have a nice flow and look very clean. I want a light background and complementary color variabts.
+
+use subtle gradients sparsly.
+
+hover effects on card components, card components appear with opacity transition.

@@ -1,0 +1,140 @@
+.favorite-button {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: inherit;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  outline: none;
+  transition: transform 0.18s;
+}
+
+.favorite-button:hover {
+  transform: scale(1.12);
+}
+
+:root {
+  --tea-green: #ccd5aeff;
+  --beige: #e9edc9ff;
+  --cornsilk: #fefae0ff;
+  --papaya-whip: #faedcdff;
+  --light-bronze: #d4a373ff;
+}
+.product-card {
+  background: linear-gradient(120deg, var(--cornsilk) 85%, var(--beige) 100%);
+  box-shadow: 0 4px 18px 0 rgba(212,163,115,0.10);
+  padding: 32px 28px 28px 28px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: box-shadow 0.25s, transform 0.25s, opacity 0.5s;
+  opacity: 0;
+  animation: fadeInCard 0.7s ease forwards;
+  border: 1px solid var(--beige);
+  cursor: pointer;
+  min-width: 280px;
+  max-width: 320px;
+  min-height: 460px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  word-break: break-word;
+  flex-grow: 1;
+  overflow: visible;
+}
+/* Ensure stars are spaced and not cut off */
+.product-card .react-stars {
+  margin-bottom: 10px;
+}
+
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 28px 0 rgba(212,163,115,0.18);
+  transform: translateY(-4px) scale(1.025);
+  opacity: 1;
+  border: 1.5px solid var(--light-bronze);
+}
+
+.product-card img {
+  width: 180px;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: var(--tea-green);
+  box-shadow: 0 2px 8px 0 rgba(212,163,115,0.07);
+  display: block;
+}
+
+.product-card h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.18rem;
+  color: var(--light-bronze);
+  margin: 8px 0 2px 0;
+  text-align: center;
+}
+
+.product-card h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  color: var(--d4a373ff, #d4a373);
+  margin: 0 0 6px 0;
+  font-weight: 400;
+  text-align: center;
+}
+
+.product-card p {
+  font-size: 1.05rem;
+  color: #333;
+  margin: 8px 0 10px 0;
+  text-align: center;
+}
+
+.product-card svg {
+  color: var(--light-bronze);
+  margin: 6px 0 0 0;
+  transition: color 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.product-card svg:hover {
+  color: #b97a3a;
+  transform: scale(1.12);
+}
+
+
+.product-card button,
+.add-to-cart-btn {
+  margin-top: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  background: linear-gradient(90deg, var(--light-bronze) 80%, var(--papaya-whip) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 22px;
+  padding: 8px 28px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(212,163,115,0.10);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.18s;
+  opacity: 0.93;
+  outline: none;
+}
+
+.product-card button:hover,
+.add-to-cart-btn:hover {
+  background: linear-gradient(90deg, var(--papaya-whip) 60%, var(--light-bronze) 100%);
+  color: var(--light-bronze);
+  box-shadow: 0 4px 16px 0 rgba(212,163,115,0.18);
+  opacity: 1;
+  transform: translateY(-2px) scale(1.04);
+}

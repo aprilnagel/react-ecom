@@ -1,0 +1,103 @@
+/* ProductDetails.css - matches site style */
+:root {
+  --tea-green: #ccd5aeff;
+  --beige: #e9edc9ff;
+  --cornsilk: #fefae0ff;
+  --papaya-whip: #faedcdff;
+  --light-bronze: #d4a373ff;
+}
+
+.product-details-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  width: 100vw;
+  background: linear-gradient(120deg, var(--cornsilk) 85%, var(--beige) 100%);
+  box-sizing: border-box;
+}
+
+.product-details-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px 0 rgba(212,163,115,0.10);
+  border: 1px solid var(--beige);
+  padding: 2.2rem 2.5rem;
+  max-width: 420px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInCard 0.7s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.product-details-card img {
+  width: 220px;
+  height: 170px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  background: var(--tea-green);
+  box-shadow: 0 2px 8px 0 rgba(212,163,115,0.07);
+}
+
+.product-details-card h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  color: var(--light-bronze);
+  margin: 10px 0 4px 0;
+  text-align: center;
+}
+
+.product-details-card h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  color: var(--d4a373ff, #d4a373);
+  margin: 0 0 10px 0;
+  font-weight: 400;
+  text-align: center;
+}
+
+.product-details-card p {
+  font-size: 1.08rem;
+  color: #333;
+  margin: 10px 0 14px 0;
+  text-align: center;
+}
+
+.product-details-card button {
+  margin-top: 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.08rem;
+  background: linear-gradient(90deg, var(--light-bronze) 80%, var(--papaya-whip) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 22px;
+  padding: 10px 32px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(212,163,115,0.10);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.18s;
+  opacity: 0.93;
+  outline: none;
+}
+
+.product-details-card button:hover {
+  background: linear-gradient(90deg, var(--papaya-whip) 60%, var(--light-bronze) 100%);
+  color: var(--light-bronze);
+  box-shadow: 0 4px 16px 0 rgba(212,163,115,0.18);
+  opacity: 1;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.product-details-card .price {
+  color: var(--light-bronze);
+  font-size: 1.18rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}

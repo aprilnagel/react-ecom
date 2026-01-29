@@ -1,0 +1,37 @@
+:root {
+  --tea-green: #ccd5aeff;
+  --beige: #e9edc9ff;
+  --cornsilk: #fefae0ff;
+  --papaya-whip: #faedcdff;
+  --light-bronze: #d4a373ff;
+}
+
+.favorites-page {
+  background: white;
+  min-height: 100vh;
+  padding: 40px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.favorites-title {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--light-bronze);
+  font-size: 2.1rem;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.favorites-empty {
+  font-family: 'Montserrat', sans-serif;
+  color: #888;
+  font-size: 1.2rem;
+  margin-top: 32px;
+  background: var(--beige);
+  padding: 18px 32px;
+  border-radius: 18px;
+  box-shadow: 0 2px 12px 0 rgba(212,163,115,0.07);
+  text-align: center;
+}

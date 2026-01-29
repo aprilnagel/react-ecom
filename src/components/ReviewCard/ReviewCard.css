@@ -1,0 +1,70 @@
+
+:root {
+  --tea-green: #ccd5aeff;
+  --beige: #e9edc9ff;
+  --cornsilk: #fefae0ff;
+  --papaya-whip: #faedcdff;
+  --light-bronze: #d4a373ff;
+}
+
+.review-card {
+  background: linear-gradient(120deg, var(--cornsilk) 85%, var(--beige) 100%);
+  border: 1px solid var(--beige);
+  padding: 1.2rem 1.4rem;
+  border-radius: 18px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 18px 0 rgba(212,163,115,0.10);
+  transition: box-shadow 0.25s, transform 0.25s, opacity 0.5s;
+  opacity: 0;
+  animation: fadeInCard 0.7s ease forwards;
+  box-sizing: border-box;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.review-card:hover {
+  box-shadow: 0 8px 28px 0 rgba(212,163,115,0.18);
+  transform: translateY(-4px) scale(1.025);
+  opacity: 1;
+  border: 1.5px solid var(--light-bronze);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .5rem;
+}
+
+.review-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  color: #f5c518; /* gold */
+  font-size: 1.2rem;
+  filter: drop-shadow(0 1px 2px rgba(212,163,115,0.10));
+}
+
+.review-comment {
+  margin: .7rem 0;
+  line-height: 1.5;
+  color: #444;
+  font-size: 1.05rem;
+}
+
+.review-date {
+  color: #a89b8c;
+  font-size: .92rem;
+  text-align: right;
+}
+
+.review-author {
+  color: var(--light-bronze);
+  font-weight: 600;
+  font-size: 1.08rem;
+}
